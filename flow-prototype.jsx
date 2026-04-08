@@ -1,10 +1,10 @@
 import { useState, useEffect } from "react";
 
 const TASKS = [
-  { id: 1, title: "LATAM pricing model review", tag: "Deep Work", mins: 45, reason: "Deck due today — blocks Nik" },
-  { id: 2, title: "Reply Emilie re: practice merge", tag: "Comms", mins: 10, reason: "Unblocks 2 decisions" },
-  { id: 3, title: "Q2 revenue review prep", tag: "Strategy", mins: 30, reason: "Board input tomorrow" },
-  { id: 4, title: "Clear Slack backlog", tag: "Admin", mins: 20, reason: "27 unread, deferrable" },
+  { id: 1, title: "Market expansion analysis", tag: "Deep Work", mins: 45, reason: "Report due today — blocks Alex" },
+  { id: 2, title: "Reply Jordan re: sprint handoff", tag: "Comms", mins: 10, reason: "Unblocks 2 decisions" },
+  { id: 3, title: "H2 planning doc prep", tag: "Strategy", mins: 30, reason: "Leadership sync tomorrow" },
+  { id: 4, title: "Clear message backlog", tag: "Admin", mins: 20, reason: "31 unread, deferrable" },
 ];
 
 const TAG = {
@@ -102,7 +102,7 @@ function HomeScreen({ energy, setEnergy, setScreen }) {
       {/* Brand */}
       <div style={{ marginBottom: 36 }}>
         <div style={{ fontFamily: "Space Mono", color: "#C6FF00", fontSize: 10, letterSpacing: 5, marginBottom: 10 }}>FLOW</div>
-        <div style={{ fontSize: 30, fontWeight: 800, color: "#F0F0F5", lineHeight: 1.15 }}>{greet},<br/>Joël.</div>
+        <div style={{ fontSize: 30, fontWeight: 800, color: "#F0F0F5", lineHeight: 1.15 }}>{greet},<br/>Morgan.</div>
         <div style={{ marginTop: 10, color: "#4A4A65", fontSize: 13 }}>4 tasks queued · 2 meetings today</div>
       </div>
 
